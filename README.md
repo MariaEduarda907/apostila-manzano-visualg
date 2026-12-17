@@ -41,7 +41,7 @@ Todos os algoritmos estão reunidos em uma única pasta, nomeados sequencialment
 1. Baixe e instale o **VisuAlg** no seu computador.
 2. Clone este repositório:
    ```bash
-   git clone https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git
+   git clone https://github.com/MariaEduarda907/apostila-manzano-visualg.git
    ```
 3. Abra o **VisuAlg**.
 4. Vá em **Arquivo > Abrir** e navegue até a pasta `apostila-manzano`.
