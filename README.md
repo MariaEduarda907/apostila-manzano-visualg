@@ -16,11 +16,11 @@ Todos os algoritmos estão reunidos em uma única pasta, nomeados sequencialment
 
 ```text
 ├── apostila-manzano/
-│   ├── L01A.alg
-│   ├── L01B.alg
-│   ├── L02A.alg
-│   ├── L02B.alg
-│   ├── L03A.alg
+│   ├── L01A.alg ... L01M.alg
+│   ├── L02A.alg ... L02L.alg
+│   ├── L03A.alg ... L03L.alg
+│   ├── L04A.alg ... L04J.alg
+│   ├── L05A.alg ... L05K.alg
 │   └── ...
 └── README.md
 ```
